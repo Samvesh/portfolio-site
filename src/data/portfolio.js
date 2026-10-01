@@ -290,7 +290,7 @@ export const skills = [
   { group: "Languages", items: ["JavaScript", "Python", "Java", "C++", "C", "SQL", "HTML", "CSS"] },
   { group: "Frameworks & Tools", items: ["React", "Vite", "Node.js", "Express.js", "FastAPI", "Spring Framework", "Tailwind CSS", "Bootstrap", "Chart.js", "Leaflet", "Pygame", "Git/GitHub", "Vercel", "Render"] },
   { group: "Databases", items: ["MongoDB", "Mongoose", "ChromaDB", "File I/O"] },
-  { group: "AI & ML", items: ["RAG Pipelines", "OpenAI Whisper", "SentenceTransformers", "Gemini 1.5 Flash", "Vector Embeddings"] },
+  { group: "AI & ML", items: ["RAG Pipelines", "OpenAI Whisper", "SentenceTransformers", "Vector Embeddings"] },
   { group: "Concepts", items: ["REST API", "SSE Streaming", "JWT Auth", "DSA", "OOP", "DBMS", "OS", "AI/ML", "IoT", "CI/CD"] },
 ];
 

@@ -166,12 +166,21 @@ export default function Home() {
             {profile.intro}
           </p>
           <div style={{ marginTop: "1.75rem" }}>
-            <Link to="/about" className="btn-ghost">
+            <button
+              type="button"
+              className="btn-ghost"
+              onClick={() => {
+                const aboutSection = document.getElementById("about");
+                if (aboutSection) {
+                  aboutSection.scrollIntoView({ behavior: "smooth" });
+                }
+              }}
+            >
               More About Me
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                 <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
-            </Link>
+            </button>
           </div>
         </div>
 
