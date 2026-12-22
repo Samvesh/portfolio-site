@@ -1,7 +1,7 @@
 export const contact = {
   email: "samveshsaini@gmail.com",
   phone: "+91 9914109971",
-  location: "Khanauri, Sangrur, Punjab",
+  location: "Pune, Maharashtra",
   github: "https://github.com/Samvesh",
   linkedin: "https://www.linkedin.com/in/samvesh-saini-aa10ba249/",
   linkedinLabel: "https://linkedin.com/in/samvesh-saini",
