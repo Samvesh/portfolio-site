@@ -272,8 +272,11 @@ export const experiences = [
   },
   {
     company: "InAmigo",
+    company: "InAmigos",
     role: "Web Development Intern",
     duration: "1 Month",
+    duration: "6 Months",
+    location: "Remote",
     details: [
       "Designed webpages for the company",
       "Reviewed existing website pages",
@@ -282,6 +285,12 @@ export const experiences = [
       "Built new webpage layouts based on company requirements",
       "Worked on responsive design improvements",
       "Contributed to website quality enhancement",
+      "Engineered an internal RAG-powered knowledge assistant using vector embeddings and semantic retrieval to help teams query company documentation and project specs in real time",
+      "Built and shipped responsive, production-ready web pages and reusable UI components from product requirements using React, JavaScript, HTML5, and CSS3",
+      "Integrated REST APIs and automated content workflows to streamline dynamic page rendering and reduce manual updates across key landing pages",
+      "Conducted a comprehensive UI/UX and accessibility audit across existing pages, resolving layout breaks, visual inconsistencies, and mobile responsiveness issues",
+      "Optimized frontend performance, asset loading, and page structure to improve user engagement, Core Web Vitals, and cross-device consistency",
+      "Collaborated with stakeholders in agile sprint cycles, translating feedback into iterative releases with clean, maintainable code",
     ],
   },
 ];
